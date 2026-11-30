@@ -40,7 +40,7 @@ param environments = [
   }
   {
     name: 'prd' // running games
-    vmSize: 'Standard_B8ms'
+    vmSize: 'Standard_B1ms' // resize for sessions Standard_B8ms
     zone: '3'
     storageGrants: [
       { container: 'artifacts', access: 'read' }
